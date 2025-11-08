@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BIO FISH — Poisson frais</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="BIO FISH — Vente de poissons frais : crevette, Makoko, Mabundu, Tilapia, Capitaine, Sol. Contact direct via WhatsApp.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">BIO FISH</a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Accueil</a>
+        <a href="#catalog">Nos poissons</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main >
+    <section id="hero" class="hero">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <h1><span class="brand" >BIO FISH  </span>Poisson frais </h1>
+          <p>La mer s'invites à ton assiette fraîcheur garantie</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Voir le catalogue</a>
+          </div> <br>
+          <div class="hero-media">
+          <img src="IMG_20251105_102424_278.jpg"alt="Pêcheur et poisson" />
+          </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section container">
+      <h2 class="section-title">Notre sélection</h2>
+      <p class="muted">Clique sur un poisson pour voir les détails et commander directement sur WhatsApp.</p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="about" class="section alt container">
+      <h2 class="section-title">À propos de BIO FISH</h2>
+      <p>Partenaire de confiance pour l'approvisionnement de  poissons de mer de qualité. Nous sélectionnons avce soin les meilleurs espèces divers</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contactez-nous</h2>
+      <form id="contactForm" class="form" onsubmit="return false;">
+        <input name="name" id="name" placeholder="Nom" required>
+        <input name="phone" id="phone" placeholder="Téléphone (optionnel)"required>
+        <textarea name="message" id="message" rows="4" placeholder="Message (ex: je souhaite commander 2 kg de Tilapia)"></textarea required>
+        <div class="form-foot">
+          <a href="danielsolo978@gmail" target="_blank" <button id="sendEmail" class="btn btn-primary"></button>Envoyer</a>
+          <span id="formStatus" class="muted"></span>
+        </div>
+      </form>
+    </section>
+      <p>© <span id="year"></span> BIO FISH ASSURANCE VIE POUR TOUS <span class="bold">Developpeur Phinee Makengo</span></p>
+    </div>
+  </footer>
+
+  <!-- Modal product -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" aria-label="Fermer">✕</button>
+      <img id="modalImg" src="" alt="" style="max-width:100%;border-radius:8px;margin-bottom:12px;">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc" class="muted"></p>
+      <div style="margin-top:12px;display:flex;gap:10px;">
+        <a id="modalWhats"  href="#" target="_blank" rel="noopener"></a>
+        <button id="modalCloseBtn" class="btn btn-outline">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
